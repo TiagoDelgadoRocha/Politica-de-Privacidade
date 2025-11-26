@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - NewCrush</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #8B5CF6;
+            --background-color: #F8F9FA;
+            --text-color: #343A40;
+            --card-bg: #FFFFFF;
+            --border-color: #E9ECEF;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 20px;
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header h1 {
+            font-size: 1.5em;
+            color: var(--primary-color);
+            margin: 0;
+        }
+
+        .back-button {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #7c4dff;
+        }
+
+        .policy-intro {
+            text-align: center;
+            padding: 30px 10px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+
+        .policy-intro h2 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .policy-intro p {
+            font-size: 1.1em;
+            color: #6C757D;
+        }
+
+        .collapsible {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+
+        .collapsible-header {
+            background-color: var(--card-bg);
+            padding: 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 1.2em;
+            font-weight: 600;
+        }
+        
+        .collapsible-header:hover {
+            background-color: #fdfdff;
+        }
+
+        .collapsible-header i {
+            color: var(--primary-color);
+            transition: transform 0.3s ease;
+        }
+        
+        .collapsible-header.active .fa-chevron-down {
+            transform: rotate(180deg);
+        }
+
+        .collapsible-content {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out, padding 0.4s ease-out;
+        }
+        
+        .collapsible-content div {
+            padding-bottom: 20px;
+        }
+
+        .collapsible-content ul {
+            list-style-type: none;
+            padding-left: 10px;
+        }
+
+        .collapsible-content ul li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .collapsible-content ul li i {
+            color: var(--primary-color);
+            margin-right: 10px;
+            margin-top: 5px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #6C757D;
+        }
+        
+        strong {
+            color: #495057;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>NewCrush</h1>
+    </header>
+
+    <div class="container">
+        <div class="policy-intro">
+            <h2>Política de Privacidade</h2>
+            <p>Sua privacidade é a nossa prioridade. Aqui explicamos como cuidamos dos seus dados.</p>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-file-alt"></i> Introdução</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Bem-vindo(a) ao <strong>NewCrush</strong>! Esta Política de Privacidade explica como coletamos, usamos, armazenamos e protegemos suas informações quando você utiliza nosso aplicativo de relacionamento e eventos sociais, disponível para iOS e Android. Nosso compromisso é com a transparência e a segurança dos seus dados. Ao usar o NewCrush, você concorda com as práticas descritas neste documento.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-database"></i> Dados que coletamos</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Para oferecer uma experiência personalizada e segura, coletamos os seguintes dados:</p>
+                    <ul>
+                        <li><i class="fas fa-user-check"></i><strong>Dados de Cadastro:</strong> Nome completo, username, email, número de telefone e data de nascimento. Exigimos idade mínima de 16 anos.</li>
+                        <li><i class="fas fa-camera-retro"></i><strong>Fotos:</strong> Uma foto de avatar (obrigatória) e até 5 fotos adicionais para seu perfil.</li>
+                        <li><i class="fas fa-heart"></i><strong>Informações de Perfil:</strong> Sua biografia, interesses e status de relacionamento ("Quem sabe" ou "Tô na pista").</li>
+                        <li><i class="fas fa-comments"></i><strong>Mensagens de Chat:</strong> Todo o conteúdo das suas conversas. Essas mensagens são criptografadas de ponta-a-ponta.</li>
+                        <li><i class="fas fa-image"></i><strong>Mídia em Chats:</strong> Fotos e outros arquivos de mídia que você compartilha em conversas privadas.</li>
+                        <li><i class="fas fa-map-marker-alt"></i><strong>Localização Aproximada:</strong> Usamos sua localização para sugerir eventos sociais próximos a você. Nunca compartilhamos sua localização exata.</li>
+                        <li><i class="fas fa-chart-line"></i><strong>Dados de Uso:</strong> Informações sobre sua atividade, como likes, dislikes, matches, e sua participação em eventos.</li>
+                        <li><i class="fas fa-bell"></i><strong>Token de Notificação:</strong> Um token anônimo (Expo Push Token) para enviar notificações push sobre novas mensagens e matches.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-cogs"></i> Como usamos seus dados</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Utilizamos seus dados para as seguintes finalidades:</p>
+                    <ul>
+                        <li><i class="fas fa-magic"></i><strong>Criar e gerenciar sua conta:</strong> Para autenticar seu acesso e manter seu perfil.</li>
+                        <li><i class="fas fa-users"></i><strong>Promover conexões:</strong> Mostrar seu perfil a outros usuários e permitir o sistema de likes e matches.</li>
+                        <li><i class="fas fa-paper-plane"></i><strong>Habilitar a comunicação:</strong> Permitir que você converse com seus matches através do nosso chat seguro.</li>
+                        <li><i class="fas fa-calendar-check"></i><strong>Sugerir eventos:</strong> Usar sua localização aproximada para conectar você a eventos sociais relevantes.</li>
+                        <li><i class="fas fa-shield-alt"></i><strong>Segurança e proteção:</strong> Implementar nosso sistema de denúncias, monitorar atividades suspeitas e proteger nossa comunidade.</li>
+                        <li><i class="fas fa-bullhorn"></i><strong>Enviar notificações:</strong> Manter você informado sobre atividades importantes na sua conta.</li>
+                        <li><i class="fas fa-tools"></i><strong>Melhorar o aplicativo:</strong> Analisar dados de uso de forma agregada para aprimorar nossas funcionalidades e a experiência do usuário.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-share-alt"></i> Compartilhamento de dados</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Sua privacidade é fundamental. <strong>Nós não vendemos, alugamos ou compartilhamos seus dados pessoais com terceiros para fins de marketing.</strong></p>
+                    <p>O compartilhamento de dados ocorre apenas nas seguintes circunstâncias:</p>
+                    <ul>
+                        <li><i class="fas fa-server"></i><strong>Provedores de Serviço:</strong> Usamos a plataforma Supabase (EUA) para nosso banco de dados (PostgreSQL), armazenamento de arquivos (Storage) e autenticação (Auth). Isso implica uma <strong>transferência internacional de dados</strong>, que é realizada sob cláusulas contratuais que garantem a proteção dos seus dados.</li>
+                        <li><i class="fas fa-gavel"></i><strong>Obrigações Legais:</strong> Poderemos compartilhar dados se formos obrigados por lei, por uma ordem judicial ou para cooperar com autoridades em investigações.</li>
+                        <li><i class="fas fa-user-shield"></i><strong>Proteção e Segurança:</strong> Para investigar e combater fraudes, violações dos nossos termos de uso ou proteger a segurança dos nossos usuários.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-lock"></i> Segurança e Criptografia</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Toda a comunicação entre o aplicativo e nossos servidores é protegida com criptografia HTTPS. As mensagens trocadas no chat são criptografadas de ponta-a-ponta usando o padrão <strong>AES-256</strong>, o que significa que nem mesmo nossa equipe tem acesso ao conteúdo das suas conversas. Nossos servidores e banco de dados (Supabase) possuem múltiplas camadas de segurança para proteger seus dados contra acessos não autorizados.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-balance-scale"></i> Seus Direitos (LGPD)</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>De acordo com a Lei Geral de Proteção de Dados (LGPD) do Brasil, você tem os seguintes direitos:</p>
+                    <ul>
+                        <li><i class="fas fa-eye"></i><strong>Acesso:</strong> Solicitar o acesso aos dados que temos sobre você.</li>
+                        <li><i class="fas fa-pencil-alt"></i><strong>Correção:</strong> Corrigir dados incompletos, inexatos ou desatualizados.</li>
+                        <li><i class="fas fa-trash-alt"></i><strong>Exclusão:</strong> Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em não conformidade.</li>
+                        <li><i class="fas fa-exchange-alt"></i><strong>Portabilidade:</strong> Solicitar a portabilidade dos seus dados a outro fornecedor de serviço.</li>
+                        <li><i class="fas fa-info-circle"></i><strong>Informação:</strong> Ser informado sobre as entidades com as quais compartilhamos seus dados.</li>
+                        <li><i class="fas fa-ban"></i><strong>Revogação do Consentimento:</strong> Revogar seu consentimento a qualquer momento.</li>
+                    </ul>
+                    <p>Para exercer seus direitos, entre em contato conosco pelo email fornecido no final desta política.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-cookie-bite"></i> Cookies e Tecnologias Similares</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Como um aplicativo mobile, não usamos cookies de navegador tradicionais. No entanto, utilizamos tecnologias similares para o funcionamento do app:</p>
+                    <ul>
+                        <li><i class="fas fa-ticket-alt"></i><strong>Tokens de Autenticação:</strong> Para manter sua sessão ativa de forma segura.</li>
+                        <li><i class="fas fa-mobile-alt"></i><strong>Identificadores de Dispositivo:</strong> Para enviar notificações push (Expo Push Token) e analisar problemas técnicos.</li>
+                    </ul>
+                    <p>Essas tecnologias são estritamente necessárias para a funcionalidade do aplicativo e não para rastreamento publicitário.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-history"></i> Retenção de Dados</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Manteremos seus dados pessoais apenas pelo tempo necessário para cumprir as finalidades para as quais foram coletados, ou seja, enquanto sua conta no NewCrush estiver ativa. Caso você decida excluir sua conta, seus dados serão permanentemente apagados, conforme detalhado na seção "Exclusão de Conta".</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-user-slash"></i> Exclusão de Conta</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Você tem total controle sobre sua conta e pode excluí-la a qualquer momento. A opção de exclusão está disponível diretamente na tela de "Perfil" dentro do aplicativo.</p>
+                    <p><strong>Atenção:</strong> Ao confirmar a exclusão da sua conta, <strong>TODOS os seus dados serão apagados de forma permanente e irreversível</strong>. Isso inclui seu perfil, fotos, biografia, matches, mensagens e histórico de atividades. Esta ação não pode ser desfeita.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-sync-alt"></i> Alterações na Política</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Podemos atualizar esta Política de Privacidade periodicamente. Quando fizermos alterações significativas, notificaremos você através do aplicativo ou por outros meios, como email. Recomendamos que você revise esta página regularmente para se manter informado.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="collapsible">
+            <button class="collapsible-header">
+                <span><i class="fas fa-envelope"></i> Contato</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="collapsible-content">
+                <div>
+                    <p>Se você tiver qualquer dúvida, preocupação ou solicitação relacionada a esta Política de Privacidade ou aos seus dados, entre em contato conosco:</p>
+                    <p><i class="fas fa-at"></i> <strong>Email:</strong> <a href="mailto:lucasdelgadorocha@gmail.com">lucasdelgadorocha@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <p>Última atualização: 26 de novembro de 2025</p>
+    </footer>
+
+    <script>
+        const collapsibles = document.querySelectorAll(".collapsible-header");
+
+        collapsibles.forEach(button => {
+            button.addEventListener("click", function() {
+                this.classList.toggle("active");
+                const content = this.nextElementSibling;
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                    content.style.padding = "0 20px";
+                } else {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    content.style.padding = "0 20px";
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
